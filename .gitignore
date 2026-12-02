@@ -1,0 +1,23 @@
+# Byte-compiled / Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# Data files (keep raw CSV, ignore temporary or database artifacts if needed)
+data/enterprise_warehouse.db
+
+# Power BI temporary lock files
+*.tmp
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# IDE & Editor settings
+.vscode/
+.idea/

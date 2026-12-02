@@ -1,0 +1,980 @@
+product_key,product_id,product_name,category_id,category_name,price
+784_Smartphone,784,Smartphone,10,Electronics,373.36
+682_Soccer_Ball,682,Soccer Ball,50,Sports & Outdoors,299.34
+684_Tent,684,Tent,50,Sports & Outdoors,23.0
+204_Story_Book,204,Story Book,40,Books & Stationery,230.11
+202_Skirt,202,Skirt,20,Fashion,176.72
+829_Smartphone,829,Smartphone,10,Electronics,196.16
+706_Tablet,706,Tablet,10,Electronics,272.75
+405_Yoga_Mat,405,Yoga Mat,50,Sports & Outdoors,292.9
+549_Pillow,549,Pillow,30,Home & Living,429.11
+545_Blanket,545,Blanket,30,Home & Living,191.39
+549_Smartwatch,549,Smartwatch,10,Electronics,321.14
+773_Notebook,773,Notebook,40,Books & Stationery,494.87
+526_Pillow,526,Pillow,30,Home & Living,122.23
+544_Laptop,544,Laptop,10,Electronics,457.44
+943_Pen,943,Pen,40,Books & Stationery,443.49
+297_Shirt,297,Shirt,20,Fashion,274.1
+107_Notebook,107,Notebook,40,Books & Stationery,117.47
+871_Smartphone,871,Smartphone,10,Electronics,84.89
+457_Tablet,457,Tablet,10,Electronics,196.99
+941_Smartphone,941,Smartphone,10,Electronics,344.04
+853_Pillow,853,Pillow,30,Home & Living,153.82
+938_Carpet,938,Carpet,30,Home & Living,383.36
+867_Carpet,867,Carpet,30,Home & Living,308.4
+424_Soccer_Ball,424,Soccer Ball,50,Sports & Outdoors,303.48
+461_Blanket,461,Blanket,30,Home & Living,38.38
+485_Novel,485,Novel,40,Books & Stationery,489.21
+704_Eraser,704,Eraser,40,Books & Stationery,90.91
+732_Shirt,732,Shirt,20,Fashion,380.08
+815_Vase,815,Vase,30,Home & Living,450.81
+768_Pillow,768,Pillow,30,Home & Living,298.27
+658_Laptop,658,Laptop,10,Electronics,43.03
+314_Dress,314,Dress,20,Fashion,337.8
+264_Tent,264,Tent,50,Sports & Outdoors,241.61
+653_Tablet,653,Tablet,10,Electronics,183.61
+289_Smartphone,289,Smartphone,10,Electronics,207.28
+353_Pants,353,Pants,20,Fashion,272.78
+824_T-shirt,824,T-shirt,20,Fashion,227.13
+499_Soccer_Ball,499,Soccer Ball,50,Sports & Outdoors,484.81
+374_Skirt,374,Skirt,20,Fashion,452.2
+355_Vase,355,Vase,30,Home & Living,149.77
+573_Running_Shoes,573,Running Shoes,50,Sports & Outdoors,85.85
+861_Soccer_Ball,861,Soccer Ball,50,Sports & Outdoors,376.51
+410_Basketball,410,Basketball,50,Sports & Outdoors,37.87
+615_Soccer_Ball,615,Soccer Ball,50,Sports & Outdoors,340.85
+673_Basketball,673,Basketball,50,Sports & Outdoors,293.67
+182_Tent,182,Tent,50,Sports & Outdoors,266.16
+971_Dress,971,Dress,20,Fashion,203.94
+476_Smartphone,476,Smartphone,10,Electronics,234.56
+161_Shirt,161,Shirt,20,Fashion,139.95
+837_Painting,837,Painting,30,Home & Living,87.3
+416_Soccer_Ball,416,Soccer Ball,50,Sports & Outdoors,337.25
+660_Dress,660,Dress,20,Fashion,66.56
+961_Carpet,961,Carpet,30,Home & Living,113.21
+309_Carpet,309,Carpet,30,Home & Living,249.38
+294_Pillow,294,Pillow,30,Home & Living,11.74
+649_Eraser,649,Eraser,40,Books & Stationery,355.78
+945_Shirt,945,Shirt,20,Fashion,27.65
+395_T-shirt,395,T-shirt,20,Fashion,161.05
+922_T-shirt,922,T-shirt,20,Fashion,183.3
+799_Basketball,799,Basketball,50,Sports & Outdoors,463.62
+311_Skirt,311,Skirt,20,Fashion,22.15
+216_Story_Book,216,Story Book,40,Books & Stationery,140.73
+684_Story_Book,684,Story Book,40,Books & Stationery,107.79
+354_Pants,354,Pants,20,Fashion,21.6
+202_Headphones,202,Headphones,10,Electronics,182.06
+119_Yoga_Mat,119,Yoga Mat,50,Sports & Outdoors,470.23
+533_Yoga_Mat,533,Yoga Mat,50,Sports & Outdoors,28.75
+362_Vase,362,Vase,30,Home & Living,307.04
+721_Dress,721,Dress,20,Fashion,31.75
+732_Basketball,732,Basketball,50,Sports & Outdoors,188.47
+675_Yoga_Mat,675,Yoga Mat,50,Sports & Outdoors,335.06
+569_Vase,569,Vase,30,Home & Living,169.83
+915_Pen,915,Pen,40,Books & Stationery,341.89
+260_Soccer_Ball,260,Soccer Ball,50,Sports & Outdoors,158.9
+381_Vase,381,Vase,30,Home & Living,226.48
+755_T-shirt,755,T-shirt,20,Fashion,149.06
+624_Dress,624,Dress,20,Fashion,120.07
+551_Eraser,551,Eraser,40,Books & Stationery,426.37
+293_Basketball,293,Basketball,50,Sports & Outdoors,361.99
+621_Running_Shoes,621,Running Shoes,50,Sports & Outdoors,34.61
+212_Skirt,212,Skirt,20,Fashion,337.11
+141_Eraser,141,Eraser,40,Books & Stationery,409.35
+858_Story_Book,858,Story Book,40,Books & Stationery,374.39
+351_Carpet,351,Carpet,30,Home & Living,247.45
+606_Blanket,606,Blanket,30,Home & Living,143.14
+166_Pants,166,Pants,20,Fashion,197.69
+348_Notebook,348,Notebook,40,Books & Stationery,275.88
+653_Eraser,653,Eraser,40,Books & Stationery,473.57
+209_Pen,209,Pen,40,Books & Stationery,12.89
+491_Eraser,491,Eraser,40,Books & Stationery,376.28
+770_Story_Book,770,Story Book,40,Books & Stationery,143.74
+349_Story_Book,349,Story Book,40,Books & Stationery,421.85
+634_Eraser,634,Eraser,40,Books & Stationery,286.55
+142_Story_Book,142,Story Book,40,Books & Stationery,34.64
+979_Vase,979,Vase,30,Home & Living,146.35
+650_Smartwatch,650,Smartwatch,10,Electronics,35.52
+994_Smartphone,994,Smartphone,10,Electronics,475.31
+912_Pants,912,Pants,20,Fashion,242.04
+101_Painting,101,Painting,30,Home & Living,92.22
+865_Dress,865,Dress,20,Fashion,62.97
+563_Pen,563,Pen,40,Books & Stationery,471.32
+613_T-shirt,613,T-shirt,20,Fashion,351.62
+705_Smartwatch,705,Smartwatch,10,Electronics,393.49
+292_Smartwatch,292,Smartwatch,10,Electronics,327.3
+952_Tablet,952,Tablet,10,Electronics,480.79
+832_Skirt,832,Skirt,20,Fashion,96.31
+918_Running_Shoes,918,Running Shoes,50,Sports & Outdoors,237.79
+360_T-shirt,360,T-shirt,20,Fashion,146.67
+863_Running_Shoes,863,Running Shoes,50,Sports & Outdoors,174.83
+575_Dress,575,Dress,20,Fashion,400.94
+133_Carpet,133,Carpet,30,Home & Living,14.97
+159_Eraser,159,Eraser,40,Books & Stationery,381.5
+704_Novel,704,Novel,40,Books & Stationery,55.6
+793_Yoga_Mat,793,Yoga Mat,50,Sports & Outdoors,241.9
+273_Yoga_Mat,273,Yoga Mat,50,Sports & Outdoors,182.39
+798_Laptop,798,Laptop,10,Electronics,164.62
+182_Pants,182,Pants,20,Fashion,116.03
+222_Tent,222,Tent,50,Sports & Outdoors,148.67
+793_Blanket,793,Blanket,30,Home & Living,158.11
+399_Smartwatch,399,Smartwatch,10,Electronics,153.15
+914_Smartphone,914,Smartphone,10,Electronics,291.29
+774_Headphones,774,Headphones,10,Electronics,471.12
+363_Novel,363,Novel,40,Books & Stationery,292.74
+783_Yoga_Mat,783,Yoga Mat,50,Sports & Outdoors,51.74
+466_Tent,466,Tent,50,Sports & Outdoors,397.46
+988_Notebook,988,Notebook,40,Books & Stationery,431.48
+334_Soccer_Ball,334,Soccer Ball,50,Sports & Outdoors,474.32
+978_Laptop,978,Laptop,10,Electronics,127.53
+237_Eraser,237,Eraser,40,Books & Stationery,240.26
+555_Novel,555,Novel,40,Books & Stationery,346.82
+695_Skirt,695,Skirt,20,Fashion,66.24
+135_T-shirt,135,T-shirt,20,Fashion,39.22
+318_Vase,318,Vase,30,Home & Living,70.93
+757_Carpet,757,Carpet,30,Home & Living,274.59
+386_Notebook,386,Notebook,40,Books & Stationery,305.82
+115_Tent,115,Tent,50,Sports & Outdoors,475.89
+285_Skirt,285,Skirt,20,Fashion,264.29
+744_Running_Shoes,744,Running Shoes,50,Sports & Outdoors,321.04
+910_Notebook,910,Notebook,40,Books & Stationery,167.32
+749_Notebook,749,Notebook,40,Books & Stationery,334.67
+858_Novel,858,Novel,40,Books & Stationery,164.11
+261_Soccer_Ball,261,Soccer Ball,50,Sports & Outdoors,332.25
+632_Yoga_Mat,632,Yoga Mat,50,Sports & Outdoors,315.09
+363_Dress,363,Dress,20,Fashion,279.12
+369_Smartphone,369,Smartphone,10,Electronics,486.84
+398_Carpet,398,Carpet,30,Home & Living,16.7
+233_Tablet,233,Tablet,10,Electronics,474.06
+543_Carpet,543,Carpet,30,Home & Living,355.65
+798_Skirt,798,Skirt,20,Fashion,280.12
+620_T-shirt,620,T-shirt,20,Fashion,145.36
+845_Pillow,845,Pillow,30,Home & Living,148.59
+177_Story_Book,177,Story Book,40,Books & Stationery,228.81
+178_Running_Shoes,178,Running Shoes,50,Sports & Outdoors,233.12
+395_Shirt,395,Shirt,20,Fashion,197.66
+394_Pen,394,Pen,40,Books & Stationery,494.32
+775_Laptop,775,Laptop,10,Electronics,256.12
+937_Novel,937,Novel,40,Books & Stationery,267.72
+114_T-shirt,114,T-shirt,20,Fashion,240.05
+625_Headphones,625,Headphones,10,Electronics,427.65
+575_Eraser,575,Eraser,40,Books & Stationery,27.59
+180_Blanket,180,Blanket,30,Home & Living,375.92
+971_Tablet,971,Tablet,10,Electronics,91.52
+203_Headphones,203,Headphones,10,Electronics,185.65
+204_Basketball,204,Basketball,50,Sports & Outdoors,93.29
+955_Skirt,955,Skirt,20,Fashion,457.29
+606_Notebook,606,Notebook,40,Books & Stationery,336.75
+656_T-shirt,656,T-shirt,20,Fashion,226.45
+836_Notebook,836,Notebook,40,Books & Stationery,233.85
+167_Novel,167,Novel,40,Books & Stationery,126.23
+883_Pillow,883,Pillow,30,Home & Living,489.19
+112_Smartwatch,112,Smartwatch,10,Electronics,375.13
+629_Blanket,629,Blanket,30,Home & Living,321.94
+189_T-shirt,189,T-shirt,20,Fashion,452.67
+276_Smartwatch,276,Smartwatch,10,Electronics,188.78
+139_Story_Book,139,Story Book,40,Books & Stationery,108.39
+111_Yoga_Mat,111,Yoga Mat,50,Sports & Outdoors,416.93
+683_Painting,683,Painting,30,Home & Living,404.07
+563_Skirt,563,Skirt,20,Fashion,483.96
+633_Headphones,633,Headphones,10,Electronics,272.92
+975_Carpet,975,Carpet,30,Home & Living,196.7
+157_Skirt,157,Skirt,20,Fashion,22.26
+620_Tablet,620,Tablet,10,Electronics,455.6
+910_Smartphone,910,Smartphone,10,Electronics,159.14
+157_Basketball,157,Basketball,50,Sports & Outdoors,200.44
+661_Running_Shoes,661,Running Shoes,50,Sports & Outdoors,297.8
+839_Tablet,839,Tablet,10,Electronics,311.67
+128_Pen,128,Pen,40,Books & Stationery,475.77
+719_Yoga_Mat,719,Yoga Mat,50,Sports & Outdoors,39.67
+210_Novel,210,Novel,40,Books & Stationery,334.76
+845_Basketball,845,Basketball,50,Sports & Outdoors,297.33
+579_Soccer_Ball,579,Soccer Ball,50,Sports & Outdoors,145.86
+602_T-shirt,602,T-shirt,20,Fashion,333.92
+299_Shirt,299,Shirt,20,Fashion,168.65
+123_Eraser,123,Eraser,40,Books & Stationery,65.69
+928_Tent,928,Tent,50,Sports & Outdoors,63.44
+643_Yoga_Mat,643,Yoga Mat,50,Sports & Outdoors,234.44
+314_Pen,314,Pen,40,Books & Stationery,346.19
+371_Headphones,371,Headphones,10,Electronics,308.07
+175_Tent,175,Tent,50,Sports & Outdoors,358.95
+423_Eraser,423,Eraser,40,Books & Stationery,306.66
+953_Basketball,953,Basketball,50,Sports & Outdoors,220.73
+619_Pen,619,Pen,40,Books & Stationery,367.51
+886_Blanket,886,Blanket,30,Home & Living,346.54
+843_Tablet,843,Tablet,10,Electronics,57.32
+436_Smartwatch,436,Smartwatch,10,Electronics,478.75
+389_Vase,389,Vase,30,Home & Living,435.37
+874_Painting,874,Painting,30,Home & Living,60.76
+417_T-shirt,417,T-shirt,20,Fashion,181.56
+405_Basketball,405,Basketball,50,Sports & Outdoors,405.54
+206_Tent,206,Tent,50,Sports & Outdoors,22.86
+568_Dress,568,Dress,20,Fashion,354.32
+448_Pants,448,Pants,20,Fashion,287.5
+511_Smartphone,511,Smartphone,10,Electronics,375.59
+144_Dress,144,Dress,20,Fashion,162.7
+287_Smartphone,287,Smartphone,10,Electronics,86.23
+722_Pen,722,Pen,40,Books & Stationery,247.97
+490_Soccer_Ball,490,Soccer Ball,50,Sports & Outdoors,179.13
+336_Eraser,336,Eraser,40,Books & Stationery,336.89
+959_Smartphone,959,Smartphone,10,Electronics,110.17
+190_Painting,190,Painting,30,Home & Living,68.79
+218_Eraser,218,Eraser,40,Books & Stationery,354.8
+852_Pillow,852,Pillow,30,Home & Living,204.56
+974_Headphones,974,Headphones,10,Electronics,292.12
+991_Pillow,991,Pillow,30,Home & Living,208.47
+484_Notebook,484,Notebook,40,Books & Stationery,53.18
+780_Soccer_Ball,780,Soccer Ball,50,Sports & Outdoors,203.93
+932_T-shirt,932,T-shirt,20,Fashion,260.14
+981_Painting,981,Painting,30,Home & Living,366.42
+320_Dress,320,Dress,20,Fashion,106.66
+394_Running_Shoes,394,Running Shoes,50,Sports & Outdoors,343.76
+814_Painting,814,Painting,30,Home & Living,83.97
+911_Carpet,911,Carpet,30,Home & Living,37.52
+535_Smartphone,535,Smartphone,10,Electronics,190.68
+748_Smartwatch,748,Smartwatch,10,Electronics,301.1
+884_Tablet,884,Tablet,10,Electronics,455.43
+713_Eraser,713,Eraser,40,Books & Stationery,83.92
+248_Pillow,248,Pillow,30,Home & Living,257.23
+538_Eraser,538,Eraser,40,Books & Stationery,266.15
+400_Pen,400,Pen,40,Books & Stationery,389.49
+843_Pillow,843,Pillow,30,Home & Living,171.55
+481_Basketball,481,Basketball,50,Sports & Outdoors,173.35
+398_Vase,398,Vase,30,Home & Living,73.19
+468_Notebook,468,Notebook,40,Books & Stationery,408.46
+816_Soccer_Ball,816,Soccer Ball,50,Sports & Outdoors,326.55
+371_Blanket,371,Blanket,30,Home & Living,476.07
+651_Pants,651,Pants,20,Fashion,85.92
+188_Tent,188,Tent,50,Sports & Outdoors,28.5
+335_Running_Shoes,335,Running Shoes,50,Sports & Outdoors,85.58
+151_Skirt,151,Skirt,20,Fashion,31.41
+471_Eraser,471,Eraser,40,Books & Stationery,149.61
+361_Dress,361,Dress,20,Fashion,483.14
+489_Running_Shoes,489,Running Shoes,50,Sports & Outdoors,236.22
+961_Story_Book,961,Story Book,40,Books & Stationery,410.28
+671_Notebook,671,Notebook,40,Books & Stationery,281.72
+558_Headphones,558,Headphones,10,Electronics,51.1
+789_Skirt,789,Skirt,20,Fashion,54.94
+124_Tablet,124,Tablet,10,Electronics,36.1
+281_Headphones,281,Headphones,10,Electronics,120.02
+967_Blanket,967,Blanket,30,Home & Living,77.42
+976_Skirt,976,Skirt,20,Fashion,229.81
+171_Pants,171,Pants,20,Fashion,278.91
+644_Blanket,644,Blanket,30,Home & Living,157.56
+400_Running_Shoes,400,Running Shoes,50,Sports & Outdoors,40.78
+802_Tent,802,Tent,50,Sports & Outdoors,128.55
+450_Blanket,450,Blanket,30,Home & Living,289.63
+665_Pillow,665,Pillow,30,Home & Living,477.17
+144_Soccer_Ball,144,Soccer Ball,50,Sports & Outdoors,201.32
+957_Painting,957,Painting,30,Home & Living,376.19
+502_Smartwatch,502,Smartwatch,10,Electronics,370.24
+847_Pants,847,Pants,20,Fashion,40.92
+145_T-shirt,145,T-shirt,20,Fashion,164.64
+491_Running_Shoes,491,Running Shoes,50,Sports & Outdoors,134.12
+321_Headphones,321,Headphones,10,Electronics,143.88
+234_Pen,234,Pen,40,Books & Stationery,176.13
+631_Yoga_Mat,631,Yoga Mat,50,Sports & Outdoors,402.56
+773_Shirt,773,Shirt,20,Fashion,153.95
+157_Vase,157,Vase,30,Home & Living,305.28
+854_Novel,854,Novel,40,Books & Stationery,366.14
+756_Smartphone,756,Smartphone,10,Electronics,338.88
+544_T-shirt,544,T-shirt,20,Fashion,79.96
+825_T-shirt,825,T-shirt,20,Fashion,125.64
+502_Soccer_Ball,502,Soccer Ball,50,Sports & Outdoors,306.5
+148_Novel,148,Novel,40,Books & Stationery,291.22
+990_Blanket,990,Blanket,30,Home & Living,480.65
+826_Eraser,826,Eraser,40,Books & Stationery,67.7
+721_Yoga_Mat,721,Yoga Mat,50,Sports & Outdoors,350.05
+442_Tablet,442,Tablet,10,Electronics,94.6
+151_Painting,151,Painting,30,Home & Living,357.67
+452_Pants,452,Pants,20,Fashion,398.91
+279_Pants,279,Pants,20,Fashion,397.28
+614_Eraser,614,Eraser,40,Books & Stationery,73.59
+150_Eraser,150,Eraser,40,Books & Stationery,211.29
+899_Pillow,899,Pillow,30,Home & Living,230.49
+539_Tent,539,Tent,50,Sports & Outdoors,99.16
+643_Smartphone,643,Smartphone,10,Electronics,263.87
+266_Dress,266,Dress,20,Fashion,474.27
+261_Blanket,261,Blanket,30,Home & Living,321.18
+360_Tent,360,Tent,50,Sports & Outdoors,55.78
+632_Pants,632,Pants,20,Fashion,332.78
+909_Soccer_Ball,909,Soccer Ball,50,Sports & Outdoors,414.37
+742_Yoga_Mat,742,Yoga Mat,50,Sports & Outdoors,329.05
+685_Eraser,685,Eraser,40,Books & Stationery,151.94
+681_Notebook,681,Notebook,40,Books & Stationery,232.24
+761_Pen,761,Pen,40,Books & Stationery,109.97
+241_Painting,241,Painting,30,Home & Living,487.93
+702_Headphones,702,Headphones,10,Electronics,128.45
+880_Smartphone,880,Smartphone,10,Electronics,152.2
+282_Dress,282,Dress,20,Fashion,467.54
+360_Eraser,360,Eraser,40,Books & Stationery,238.74
+180_Eraser,180,Eraser,40,Books & Stationery,234.04
+220_Headphones,220,Headphones,10,Electronics,252.5
+792_Smartphone,792,Smartphone,10,Electronics,221.15
+954_Pillow,954,Pillow,30,Home & Living,206.28
+596_Pillow,596,Pillow,30,Home & Living,199.31
+110_Tent,110,Tent,50,Sports & Outdoors,68.22
+985_Carpet,985,Carpet,30,Home & Living,470.08
+993_Soccer_Ball,993,Soccer Ball,50,Sports & Outdoors,32.2
+775_Running_Shoes,775,Running Shoes,50,Sports & Outdoors,82.98
+648_Blanket,648,Blanket,30,Home & Living,202.55
+172_Carpet,172,Carpet,30,Home & Living,415.86
+247_Novel,247,Novel,40,Books & Stationery,190.5
+380_Pillow,380,Pillow,30,Home & Living,302.49
+440_Tent,440,Tent,50,Sports & Outdoors,121.5
+890_Running_Shoes,890,Running Shoes,50,Sports & Outdoors,82.41
+722_Laptop,722,Laptop,10,Electronics,19.28
+507_Skirt,507,Skirt,20,Fashion,255.89
+588_Laptop,588,Laptop,10,Electronics,264.15
+111_Running_Shoes,111,Running Shoes,50,Sports & Outdoors,163.74
+855_Yoga_Mat,855,Yoga Mat,50,Sports & Outdoors,341.18
+403_Carpet,403,Carpet,30,Home & Living,247.25
+676_Painting,676,Painting,30,Home & Living,355.4
+819_Carpet,819,Carpet,30,Home & Living,467.51
+139_Running_Shoes,139,Running Shoes,50,Sports & Outdoors,448.92
+246_Dress,246,Dress,20,Fashion,30.61
+799_Vase,799,Vase,30,Home & Living,114.85
+675_Blanket,675,Blanket,30,Home & Living,63.52
+880_Basketball,880,Basketball,50,Sports & Outdoors,322.59
+714_Skirt,714,Skirt,20,Fashion,329.92
+665_Painting,665,Painting,30,Home & Living,149.85
+263_Basketball,263,Basketball,50,Sports & Outdoors,272.22
+339_Skirt,339,Skirt,20,Fashion,442.3
+861_Pen,861,Pen,40,Books & Stationery,101.29
+455_Smartphone,455,Smartphone,10,Electronics,156.21
+463_Vase,463,Vase,30,Home & Living,494.66
+889_Shirt,889,Shirt,20,Fashion,239.33
+627_Notebook,627,Notebook,40,Books & Stationery,362.11
+674_Basketball,674,Basketball,50,Sports & Outdoors,95.99
+234_Yoga_Mat,234,Yoga Mat,50,Sports & Outdoors,52.5
+133_Notebook,133,Notebook,40,Books & Stationery,468.55
+922_Painting,922,Painting,30,Home & Living,157.95
+383_Blanket,383,Blanket,30,Home & Living,40.44
+799_Yoga_Mat,799,Yoga Mat,50,Sports & Outdoors,348.24
+125_Basketball,125,Basketball,50,Sports & Outdoors,117.37
+472_Yoga_Mat,472,Yoga Mat,50,Sports & Outdoors,213.76
+369_Pants,369,Pants,20,Fashion,343.37
+233_Eraser,233,Eraser,40,Books & Stationery,354.85
+260_Tent,260,Tent,50,Sports & Outdoors,109.06
+503_Running_Shoes,503,Running Shoes,50,Sports & Outdoors,66.96
+521_Running_Shoes,521,Running Shoes,50,Sports & Outdoors,406.26
+108_Soccer_Ball,108,Soccer Ball,50,Sports & Outdoors,283.81
+739_Notebook,739,Notebook,40,Books & Stationery,410.06
+301_Notebook,301,Notebook,40,Books & Stationery,353.19
+897_Tablet,897,Tablet,10,Electronics,25.55
+311_Notebook,311,Notebook,40,Books & Stationery,496.5
+318_Pen,318,Pen,40,Books & Stationery,49.32
+317_Pillow,317,Pillow,30,Home & Living,97.45
+852_T-shirt,852,T-shirt,20,Fashion,380.53
+364_Eraser,364,Eraser,40,Books & Stationery,195.85
+983_Blanket,983,Blanket,30,Home & Living,469.33
+389_Eraser,389,Eraser,40,Books & Stationery,385.37
+530_Soccer_Ball,530,Soccer Ball,50,Sports & Outdoors,228.76
+424_Tablet,424,Tablet,10,Electronics,225.09
+119_Laptop,119,Laptop,10,Electronics,256.91
+887_Yoga_Mat,887,Yoga Mat,50,Sports & Outdoors,292.96
+633_Shirt,633,Shirt,20,Fashion,118.31
+603_Basketball,603,Basketball,50,Sports & Outdoors,316.74
+572_Vase,572,Vase,30,Home & Living,395.04
+794_Vase,794,Vase,30,Home & Living,100.1
+614_Blanket,614,Blanket,30,Home & Living,404.83
+889_Tent,889,Tent,50,Sports & Outdoors,75.71
+332_Tablet,332,Tablet,10,Electronics,425.1
+508_Headphones,508,Headphones,10,Electronics,194.81
+344_Shirt,344,Shirt,20,Fashion,364.91
+937_Painting,937,Painting,30,Home & Living,478.94
+426_Tablet,426,Tablet,10,Electronics,458.08
+175_Shirt,175,Shirt,20,Fashion,167.59
+787_Painting,787,Painting,30,Home & Living,138.17
+292_Notebook,292,Notebook,40,Books & Stationery,458.02
+200_Pants,200,Pants,20,Fashion,17.95
+478_Notebook,478,Notebook,40,Books & Stationery,84.68
+898_Skirt,898,Skirt,20,Fashion,279.81
+388_Pen,388,Pen,40,Books & Stationery,235.81
+525_Running_Shoes,525,Running Shoes,50,Sports & Outdoors,100.18
+887_Soccer_Ball,887,Soccer Ball,50,Sports & Outdoors,421.14
+907_Tablet,907,Tablet,10,Electronics,77.37
+707_Laptop,707,Laptop,10,Electronics,257.81
+117_Running_Shoes,117,Running Shoes,50,Sports & Outdoors,333.05
+420_Smartphone,420,Smartphone,10,Electronics,269.41
+715_Running_Shoes,715,Running Shoes,50,Sports & Outdoors,405.02
+914_Pants,914,Pants,20,Fashion,104.05
+721_Novel,721,Novel,40,Books & Stationery,192.8
+988_Dress,988,Dress,20,Fashion,345.18
+311_Laptop,311,Laptop,10,Electronics,50.52
+775_Smartwatch,775,Smartwatch,10,Electronics,460.38
+822_Running_Shoes,822,Running Shoes,50,Sports & Outdoors,142.84
+287_Tent,287,Tent,50,Sports & Outdoors,332.47
+284_Shirt,284,Shirt,20,Fashion,80.65
+693_Blanket,693,Blanket,30,Home & Living,286.34
+434_Yoga_Mat,434,Yoga Mat,50,Sports & Outdoors,198.08
+542_Smartwatch,542,Smartwatch,10,Electronics,375.27
+221_Headphones,221,Headphones,10,Electronics,306.53
+246_Pillow,246,Pillow,30,Home & Living,320.72
+776_Pen,776,Pen,40,Books & Stationery,101.01
+280_Yoga_Mat,280,Yoga Mat,50,Sports & Outdoors,401.05
+468_Story_Book,468,Story Book,40,Books & Stationery,372.43
+809_Vase,809,Vase,30,Home & Living,186.36
+543_Pen,543,Pen,40,Books & Stationery,282.92
+868_Carpet,868,Carpet,30,Home & Living,55.6
+543_Headphones,543,Headphones,10,Electronics,212.77
+839_Shirt,839,Shirt,20,Fashion,265.34
+397_Painting,397,Painting,30,Home & Living,251.63
+484_Vase,484,Vase,30,Home & Living,393.51
+674_Eraser,674,Eraser,40,Books & Stationery,312.17
+736_Notebook,736,Notebook,40,Books & Stationery,422.39
+852_Vase,852,Vase,30,Home & Living,409.58
+486_Carpet,486,Carpet,30,Home & Living,474.17
+529_Notebook,529,Notebook,40,Books & Stationery,152.81
+248_Dress,248,Dress,20,Fashion,194.27
+508_Shirt,508,Shirt,20,Fashion,498.66
+391_Story_Book,391,Story Book,40,Books & Stationery,224.84
+192_Pen,192,Pen,40,Books & Stationery,46.24
+348_Running_Shoes,348,Running Shoes,50,Sports & Outdoors,276.39
+782_Soccer_Ball,782,Soccer Ball,50,Sports & Outdoors,285.98
+651_Vase,651,Vase,30,Home & Living,61.91
+560_Tent,560,Tent,50,Sports & Outdoors,294.45
+329_Eraser,329,Eraser,40,Books & Stationery,348.31
+941_Headphones,941,Headphones,10,Electronics,213.83
+522_Dress,522,Dress,20,Fashion,162.83
+862_Vase,862,Vase,30,Home & Living,57.84
+157_Pillow,157,Pillow,30,Home & Living,406.99
+988_Laptop,988,Laptop,10,Electronics,465.66
+842_Dress,842,Dress,20,Fashion,284.33
+865_Pants,865,Pants,20,Fashion,323.83
+280_Skirt,280,Skirt,20,Fashion,300.18
+563_Pillow,563,Pillow,30,Home & Living,292.9
+171_Novel,171,Novel,40,Books & Stationery,138.55
+325_Running_Shoes,325,Running Shoes,50,Sports & Outdoors,309.54
+967_Eraser,967,Eraser,40,Books & Stationery,94.54
+370_Tent,370,Tent,50,Sports & Outdoors,51.53
+766_Laptop,766,Laptop,10,Electronics,192.92
+162_Shirt,162,Shirt,20,Fashion,198.02
+158_Shirt,158,Shirt,20,Fashion,91.76
+888_Eraser,888,Eraser,40,Books & Stationery,36.27
+225_Skirt,225,Skirt,20,Fashion,482.28
+820_Pen,820,Pen,40,Books & Stationery,357.97
+958_Laptop,958,Laptop,10,Electronics,153.12
+828_Eraser,828,Eraser,40,Books & Stationery,373.83
+297_Headphones,297,Headphones,10,Electronics,389.81
+626_Eraser,626,Eraser,40,Books & Stationery,117.09
+259_Dress,259,Dress,20,Fashion,438.66
+716_Tablet,716,Tablet,10,Electronics,433.99
+486_Yoga_Mat,486,Yoga Mat,50,Sports & Outdoors,431.91
+260_Pants,260,Pants,20,Fashion,408.63
+190_Tent,190,Tent,50,Sports & Outdoors,92.5
+976_Soccer_Ball,976,Soccer Ball,50,Sports & Outdoors,76.44
+828_Pants,828,Pants,20,Fashion,132.34
+310_Pen,310,Pen,40,Books & Stationery,79.66
+792_Novel,792,Novel,40,Books & Stationery,320.48
+327_Vase,327,Vase,30,Home & Living,475.62
+554_Tablet,554,Tablet,10,Electronics,321.07
+667_Running_Shoes,667,Running Shoes,50,Sports & Outdoors,116.74
+675_Painting,675,Painting,30,Home & Living,175.5
+964_Pillow,964,Pillow,30,Home & Living,32.51
+141_Laptop,141,Laptop,10,Electronics,226.23
+106_Dress,106,Dress,20,Fashion,87.9
+184_Headphones,184,Headphones,10,Electronics,335.61
+137_Blanket,137,Blanket,30,Home & Living,220.32
+622_Novel,622,Novel,40,Books & Stationery,75.02
+347_Headphones,347,Headphones,10,Electronics,410.38
+199_Skirt,199,Skirt,20,Fashion,53.77
+576_Blanket,576,Blanket,30,Home & Living,197.53
+522_Smartwatch,522,Smartwatch,10,Electronics,286.01
+781_Pants,781,Pants,20,Fashion,460.75
+560_Smartphone,560,Smartphone,10,Electronics,78.61
+547_Notebook,547,Notebook,40,Books & Stationery,397.63
+225_Tent,225,Tent,50,Sports & Outdoors,304.0
+302_Headphones,302,Headphones,10,Electronics,110.67
+884_Pillow,884,Pillow,30,Home & Living,394.06
+688_Eraser,688,Eraser,40,Books & Stationery,44.8
+848_Skirt,848,Skirt,20,Fashion,431.8
+856_Skirt,856,Skirt,20,Fashion,477.68
+493_Blanket,493,Blanket,30,Home & Living,29.52
+700_Carpet,700,Carpet,30,Home & Living,385.88
+555_Tent,555,Tent,50,Sports & Outdoors,311.86
+129_Pants,129,Pants,20,Fashion,272.83
+222_Headphones,222,Headphones,10,Electronics,352.35
+795_T-shirt,795,T-shirt,20,Fashion,463.07
+739_Blanket,739,Blanket,30,Home & Living,68.53
+220_Notebook,220,Notebook,40,Books & Stationery,266.27
+905_Pillow,905,Pillow,30,Home & Living,388.0
+870_Soccer_Ball,870,Soccer Ball,50,Sports & Outdoors,138.85
+186_Yoga_Mat,186,Yoga Mat,50,Sports & Outdoors,37.17
+401_Smartwatch,401,Smartwatch,10,Electronics,340.32
+154_Smartphone,154,Smartphone,10,Electronics,129.83
+268_T-shirt,268,T-shirt,20,Fashion,280.9
+626_Blanket,626,Blanket,30,Home & Living,213.97
+681_Yoga_Mat,681,Yoga Mat,50,Sports & Outdoors,68.51
+531_Soccer_Ball,531,Soccer Ball,50,Sports & Outdoors,477.5
+297_Painting,297,Painting,30,Home & Living,52.33
+344_Yoga_Mat,344,Yoga Mat,50,Sports & Outdoors,372.39
+977_Story_Book,977,Story Book,40,Books & Stationery,368.91
+444_Tablet,444,Tablet,10,Electronics,21.72
+739_Headphones,739,Headphones,10,Electronics,10.72
+762_Pillow,762,Pillow,30,Home & Living,110.55
+509_Dress,509,Dress,20,Fashion,55.58
+159_Vase,159,Vase,30,Home & Living,487.53
+886_Novel,886,Novel,40,Books & Stationery,300.03
+691_Dress,691,Dress,20,Fashion,137.89
+589_Painting,589,Painting,30,Home & Living,231.85
+639_Smartwatch,639,Smartwatch,10,Electronics,185.56
+650_Smartphone,650,Smartphone,10,Electronics,87.23
+990_Soccer_Ball,990,Soccer Ball,50,Sports & Outdoors,115.36
+144_Vase,144,Vase,30,Home & Living,261.6
+439_T-shirt,439,T-shirt,20,Fashion,476.53
+294_Pants,294,Pants,20,Fashion,107.09
+482_Smartwatch,482,Smartwatch,10,Electronics,297.2
+716_Story_Book,716,Story Book,40,Books & Stationery,55.07
+520_Laptop,520,Laptop,10,Electronics,462.82
+482_Tablet,482,Tablet,10,Electronics,344.77
+961_Painting,961,Painting,30,Home & Living,228.55
+226_Dress,226,Dress,20,Fashion,254.46
+374_Story_Book,374,Story Book,40,Books & Stationery,215.43
+568_Soccer_Ball,568,Soccer Ball,50,Sports & Outdoors,494.81
+146_Notebook,146,Notebook,40,Books & Stationery,457.21
+241_Headphones,241,Headphones,10,Electronics,302.59
+879_Tablet,879,Tablet,10,Electronics,269.42
+267_Laptop,267,Laptop,10,Electronics,331.86
+354_Laptop,354,Laptop,10,Electronics,292.09
+689_Pants,689,Pants,20,Fashion,125.91
+190_Soccer_Ball,190,Soccer Ball,50,Sports & Outdoors,354.69
+869_Basketball,869,Basketball,50,Sports & Outdoors,419.98
+247_Smartphone,247,Smartphone,10,Electronics,37.52
+653_Headphones,653,Headphones,10,Electronics,459.77
+307_Dress,307,Dress,20,Fashion,39.18
+470_Smartwatch,470,Smartwatch,10,Electronics,431.73
+738_Eraser,738,Eraser,40,Books & Stationery,59.51
+431_Pen,431,Pen,40,Books & Stationery,328.1
+209_Yoga_Mat,209,Yoga Mat,50,Sports & Outdoors,119.39
+876_Blanket,876,Blanket,30,Home & Living,97.08
+375_Eraser,375,Eraser,40,Books & Stationery,25.87
+755_Basketball,755,Basketball,50,Sports & Outdoors,323.43
+100_Laptop,100,Laptop,10,Electronics,179.94
+992_Headphones,992,Headphones,10,Electronics,228.85
+576_Story_Book,576,Story Book,40,Books & Stationery,443.43
+899_Novel,899,Novel,40,Books & Stationery,416.12
+737_Skirt,737,Skirt,20,Fashion,46.12
+595_Smartphone,595,Smartphone,10,Electronics,177.49
+855_Headphones,855,Headphones,10,Electronics,301.07
+105_Story_Book,105,Story Book,40,Books & Stationery,307.59
+205_Pants,205,Pants,20,Fashion,210.55
+575_Painting,575,Painting,30,Home & Living,155.73
+901_Story_Book,901,Story Book,40,Books & Stationery,36.71
+545_Running_Shoes,545,Running Shoes,50,Sports & Outdoors,107.84
+560_Tablet,560,Tablet,10,Electronics,423.45
+973_Pillow,973,Pillow,30,Home & Living,324.51
+308_Blanket,308,Blanket,30,Home & Living,228.43
+893_Carpet,893,Carpet,30,Home & Living,40.2
+610_Carpet,610,Carpet,30,Home & Living,212.85
+722_Eraser,722,Eraser,40,Books & Stationery,215.13
+744_Basketball,744,Basketball,50,Sports & Outdoors,243.37
+511_Smartwatch,511,Smartwatch,10,Electronics,289.9
+200_Basketball,200,Basketball,50,Sports & Outdoors,68.94
+628_Pants,628,Pants,20,Fashion,71.83
+110_Pants,110,Pants,20,Fashion,418.71
+141_Smartphone,141,Smartphone,10,Electronics,200.17
+113_Running_Shoes,113,Running Shoes,50,Sports & Outdoors,459.41
+246_Running_Shoes,246,Running Shoes,50,Sports & Outdoors,65.13
+564_Smartphone,564,Smartphone,10,Electronics,285.72
+140_Vase,140,Vase,30,Home & Living,139.43
+614_Laptop,614,Laptop,10,Electronics,144.95
+305_Novel,305,Novel,40,Books & Stationery,203.94
+657_Notebook,657,Notebook,40,Books & Stationery,449.55
+200_Painting,200,Painting,30,Home & Living,422.99
+405_Pants,405,Pants,20,Fashion,157.24
+311_Vase,311,Vase,30,Home & Living,306.44
+517_Pen,517,Pen,40,Books & Stationery,382.15
+944_T-shirt,944,T-shirt,20,Fashion,162.45
+775_Tent,775,Tent,50,Sports & Outdoors,24.18
+888_Laptop,888,Laptop,10,Electronics,26.2
+618_Painting,618,Painting,30,Home & Living,413.52
+819_Laptop,819,Laptop,10,Electronics,192.51
+892_Eraser,892,Eraser,40,Books & Stationery,280.15
+396_Headphones,396,Headphones,10,Electronics,23.45
+362_Pants,362,Pants,20,Fashion,327.22
+413_Soccer_Ball,413,Soccer Ball,50,Sports & Outdoors,433.67
+125_Shirt,125,Shirt,20,Fashion,402.42
+265_Painting,265,Painting,30,Home & Living,217.67
+870_Skirt,870,Skirt,20,Fashion,158.05
+787_Smartphone,787,Smartphone,10,Electronics,260.64
+173_Tent,173,Tent,50,Sports & Outdoors,308.43
+635_Painting,635,Painting,30,Home & Living,323.89
+977_Blanket,977,Blanket,30,Home & Living,83.47
+409_Running_Shoes,409,Running Shoes,50,Sports & Outdoors,333.66
+350_Notebook,350,Notebook,40,Books & Stationery,137.12
+677_Tent,677,Tent,50,Sports & Outdoors,409.85
+783_Running_Shoes,783,Running Shoes,50,Sports & Outdoors,454.2
+291_Shirt,291,Shirt,20,Fashion,98.76
+748_Basketball,748,Basketball,50,Sports & Outdoors,473.99
+574_Dress,574,Dress,20,Fashion,216.03
+682_Novel,682,Novel,40,Books & Stationery,240.56
+597_Tablet,597,Tablet,10,Electronics,445.82
+513_Yoga_Mat,513,Yoga Mat,50,Sports & Outdoors,212.42
+809_Eraser,809,Eraser,40,Books & Stationery,447.49
+187_T-shirt,187,T-shirt,20,Fashion,248.91
+229_Smartphone,229,Smartphone,10,Electronics,231.51
+170_Skirt,170,Skirt,20,Fashion,394.75
+951_Pen,951,Pen,40,Books & Stationery,220.22
+204_Dress,204,Dress,20,Fashion,475.53
+763_Smartphone,763,Smartphone,10,Electronics,317.08
+892_Headphones,892,Headphones,10,Electronics,474.75
+118_Vase,118,Vase,30,Home & Living,445.11
+756_Blanket,756,Blanket,30,Home & Living,90.79
+433_Pants,433,Pants,20,Fashion,369.7
+931_Tablet,931,Tablet,10,Electronics,439.51
+951_Soccer_Ball,951,Soccer Ball,50,Sports & Outdoors,334.37
+427_Tablet,427,Tablet,10,Electronics,227.71
+349_Pants,349,Pants,20,Fashion,350.64
+533_Smartwatch,533,Smartwatch,10,Electronics,142.29
+660_Smartwatch,660,Smartwatch,10,Electronics,362.2
+387_Story_Book,387,Story Book,40,Books & Stationery,308.41
+257_Vase,257,Vase,30,Home & Living,154.72
+560_Notebook,560,Notebook,40,Books & Stationery,124.91
+369_Running_Shoes,369,Running Shoes,50,Sports & Outdoors,83.08
+622_Headphones,622,Headphones,10,Electronics,325.73
+953_Novel,953,Novel,40,Books & Stationery,58.91
+624_Painting,624,Painting,30,Home & Living,218.74
+911_Smartphone,911,Smartphone,10,Electronics,427.48
+448_Eraser,448,Eraser,40,Books & Stationery,141.47
+591_T-shirt,591,T-shirt,20,Fashion,206.38
+417_Pen,417,Pen,40,Books & Stationery,327.93
+923_Laptop,923,Laptop,10,Electronics,60.82
+631_Story_Book,631,Story Book,40,Books & Stationery,309.55
+681_Skirt,681,Skirt,20,Fashion,461.0
+275_Headphones,275,Headphones,10,Electronics,330.94
+766_Tent,766,Tent,50,Sports & Outdoors,119.75
+505_Soccer_Ball,505,Soccer Ball,50,Sports & Outdoors,222.1
+628_Story_Book,628,Story Book,40,Books & Stationery,421.13
+624_Laptop,624,Laptop,10,Electronics,257.73
+950_Tablet,950,Tablet,10,Electronics,167.11
+851_Shirt,851,Shirt,20,Fashion,325.23
+645_Eraser,645,Eraser,40,Books & Stationery,229.57
+811_Novel,811,Novel,40,Books & Stationery,60.3
+497_Smartwatch,497,Smartwatch,10,Electronics,481.95
+349_Skirt,349,Skirt,20,Fashion,475.67
+358_Notebook,358,Notebook,40,Books & Stationery,284.47
+247_Vase,247,Vase,30,Home & Living,65.87
+355_Carpet,355,Carpet,30,Home & Living,265.77
+121_Story_Book,121,Story Book,40,Books & Stationery,412.7
+901_Basketball,901,Basketball,50,Sports & Outdoors,101.9
+323_Dress,323,Dress,20,Fashion,62.81
+762_Soccer_Ball,762,Soccer Ball,50,Sports & Outdoors,388.35
+669_Basketball,669,Basketball,50,Sports & Outdoors,482.29
+868_Eraser,868,Eraser,40,Books & Stationery,246.64
+775_Basketball,775,Basketball,50,Sports & Outdoors,367.94
+841_Yoga_Mat,841,Yoga Mat,50,Sports & Outdoors,257.01
+343_Pants,343,Pants,20,Fashion,212.25
+162_Yoga_Mat,162,Yoga Mat,50,Sports & Outdoors,358.82
+950_Yoga_Mat,950,Yoga Mat,50,Sports & Outdoors,346.44
+969_Shirt,969,Shirt,20,Fashion,275.82
+411_Carpet,411,Carpet,30,Home & Living,245.38
+608_Yoga_Mat,608,Yoga Mat,50,Sports & Outdoors,439.96
+186_Tablet,186,Tablet,10,Electronics,81.21
+629_Dress,629,Dress,20,Fashion,344.86
+114_Blanket,114,Blanket,30,Home & Living,379.26
+806_Tent,806,Tent,50,Sports & Outdoors,433.77
+636_Yoga_Mat,636,Yoga Mat,50,Sports & Outdoors,349.54
+175_Carpet,175,Carpet,30,Home & Living,36.36
+490_Tent,490,Tent,50,Sports & Outdoors,371.84
+877_Vase,877,Vase,30,Home & Living,96.94
+798_Soccer_Ball,798,Soccer Ball,50,Sports & Outdoors,194.83
+352_Shirt,352,Shirt,20,Fashion,424.55
+183_T-shirt,183,T-shirt,20,Fashion,85.31
+399_Yoga_Mat,399,Yoga Mat,50,Sports & Outdoors,250.37
+246_Carpet,246,Carpet,30,Home & Living,117.78
+231_Skirt,231,Skirt,20,Fashion,276.11
+645_Dress,645,Dress,20,Fashion,172.22
+727_Running_Shoes,727,Running Shoes,50,Sports & Outdoors,498.35
+479_Story_Book,479,Story Book,40,Books & Stationery,453.2
+977_Headphones,977,Headphones,10,Electronics,196.87
+279_Pillow,279,Pillow,30,Home & Living,456.55
+952_Novel,952,Novel,40,Books & Stationery,155.25
+405_Laptop,405,Laptop,10,Electronics,486.1
+355_Pants,355,Pants,20,Fashion,433.83
+537_Novel,537,Novel,40,Books & Stationery,375.98
+375_Smartphone,375,Smartphone,10,Electronics,45.89
+501_Basketball,501,Basketball,50,Sports & Outdoors,456.38
+712_Notebook,712,Notebook,40,Books & Stationery,18.28
+102_Soccer_Ball,102,Soccer Ball,50,Sports & Outdoors,380.42
+874_Carpet,874,Carpet,30,Home & Living,62.01
+952_Pen,952,Pen,40,Books & Stationery,203.61
+471_Pants,471,Pants,20,Fashion,375.91
+896_Painting,896,Painting,30,Home & Living,479.12
+669_Smartphone,669,Smartphone,10,Electronics,12.46
+393_Headphones,393,Headphones,10,Electronics,112.93
+366_Eraser,366,Eraser,40,Books & Stationery,79.8
+567_T-shirt,567,T-shirt,20,Fashion,98.87
+732_Running_Shoes,732,Running Shoes,50,Sports & Outdoors,325.89
+961_Laptop,961,Laptop,10,Electronics,365.54
+500_T-shirt,500,T-shirt,20,Fashion,149.72
+844_Notebook,844,Notebook,40,Books & Stationery,312.01
+295_Yoga_Mat,295,Yoga Mat,50,Sports & Outdoors,405.77
+860_Skirt,860,Skirt,20,Fashion,145.57
+738_Pen,738,Pen,40,Books & Stationery,228.23
+638_Soccer_Ball,638,Soccer Ball,50,Sports & Outdoors,422.48
+765_Smartphone,765,Smartphone,10,Electronics,447.13
+693_Running_Shoes,693,Running Shoes,50,Sports & Outdoors,386.91
+535_Tent,535,Tent,50,Sports & Outdoors,241.33
+707_Yoga_Mat,707,Yoga Mat,50,Sports & Outdoors,75.6
+454_Soccer_Ball,454,Soccer Ball,50,Sports & Outdoors,334.71
+713_Skirt,713,Skirt,20,Fashion,88.02
+665_Skirt,665,Skirt,20,Fashion,470.2
+395_Headphones,395,Headphones,10,Electronics,191.02
+504_Vase,504,Vase,30,Home & Living,240.14
+481_Pillow,481,Pillow,30,Home & Living,354.83
+479_Carpet,479,Carpet,30,Home & Living,276.73
+101_Soccer_Ball,101,Soccer Ball,50,Sports & Outdoors,263.16
+685_Notebook,685,Notebook,40,Books & Stationery,410.45
+691_Soccer_Ball,691,Soccer Ball,50,Sports & Outdoors,255.9
+436_Yoga_Mat,436,Yoga Mat,50,Sports & Outdoors,113.64
+317_Laptop,317,Laptop,10,Electronics,213.16
+313_Pen,313,Pen,40,Books & Stationery,113.24
+506_T-shirt,506,T-shirt,20,Fashion,72.66
+816_Smartwatch,816,Smartwatch,10,Electronics,81.96
+197_Eraser,197,Eraser,40,Books & Stationery,484.93
+557_Pillow,557,Pillow,30,Home & Living,116.13
+244_Shirt,244,Shirt,20,Fashion,333.23
+554_Eraser,554,Eraser,40,Books & Stationery,299.39
+957_Laptop,957,Laptop,10,Electronics,266.13
+750_Soccer_Ball,750,Soccer Ball,50,Sports & Outdoors,96.94
+556_Tent,556,Tent,50,Sports & Outdoors,378.67
+343_Tent,343,Tent,50,Sports & Outdoors,415.49
+427_Pillow,427,Pillow,30,Home & Living,351.84
+112_Notebook,112,Notebook,40,Books & Stationery,298.63
+712_Soccer_Ball,712,Soccer Ball,50,Sports & Outdoors,218.49
+710_Headphones,710,Headphones,10,Electronics,303.16
+532_Smartwatch,532,Smartwatch,10,Electronics,266.04
+500_Vase,500,Vase,30,Home & Living,187.51
+196_Carpet,196,Carpet,30,Home & Living,217.55
+511_Story_Book,511,Story Book,40,Books & Stationery,212.48
+606_Running_Shoes,606,Running Shoes,50,Sports & Outdoors,134.35
+226_Story_Book,226,Story Book,40,Books & Stationery,428.95
+636_T-shirt,636,T-shirt,20,Fashion,115.08
+136_Soccer_Ball,136,Soccer Ball,50,Sports & Outdoors,88.76
+260_Skirt,260,Skirt,20,Fashion,463.67
+664_Pillow,664,Pillow,30,Home & Living,308.42
+460_Tent,460,Tent,50,Sports & Outdoors,150.37
+299_Skirt,299,Skirt,20,Fashion,225.1
+183_Yoga_Mat,183,Yoga Mat,50,Sports & Outdoors,105.43
+592_Basketball,592,Basketball,50,Sports & Outdoors,340.27
+292_T-shirt,292,T-shirt,20,Fashion,498.44
+753_Basketball,753,Basketball,50,Sports & Outdoors,263.69
+415_Yoga_Mat,415,Yoga Mat,50,Sports & Outdoors,365.81
+315_Blanket,315,Blanket,30,Home & Living,307.12
+125_Headphones,125,Headphones,10,Electronics,95.77
+598_Painting,598,Painting,30,Home & Living,474.04
+465_Yoga_Mat,465,Yoga Mat,50,Sports & Outdoors,350.15
+329_Vase,329,Vase,30,Home & Living,343.98
+538_Pillow,538,Pillow,30,Home & Living,197.51
+667_Vase,667,Vase,30,Home & Living,478.17
+486_Blanket,486,Blanket,30,Home & Living,150.77
+864_Smartwatch,864,Smartwatch,10,Electronics,466.38
+128_Yoga_Mat,128,Yoga Mat,50,Sports & Outdoors,99.56
+847_Story_Book,847,Story Book,40,Books & Stationery,125.08
+983_Pants,983,Pants,20,Fashion,419.8
+776_Tablet,776,Tablet,10,Electronics,310.78
+797_Carpet,797,Carpet,30,Home & Living,164.55
+263_Yoga_Mat,263,Yoga Mat,50,Sports & Outdoors,204.96
+122_Pen,122,Pen,40,Books & Stationery,470.43
+604_Skirt,604,Skirt,20,Fashion,488.49
+529_Smartphone,529,Smartphone,10,Electronics,340.31
+374_Yoga_Mat,374,Yoga Mat,50,Sports & Outdoors,101.7
+964_Yoga_Mat,964,Yoga Mat,50,Sports & Outdoors,189.3
+447_Painting,447,Painting,30,Home & Living,428.62
+232_Basketball,232,Basketball,50,Sports & Outdoors,408.95
+804_Pen,804,Pen,40,Books & Stationery,106.07
+464_Skirt,464,Skirt,20,Fashion,254.8
+438_Notebook,438,Notebook,40,Books & Stationery,132.98
+295_T-shirt,295,T-shirt,20,Fashion,115.58
+834_Notebook,834,Notebook,40,Books & Stationery,137.29
+526_Painting,526,Painting,30,Home & Living,19.72
+519_Basketball,519,Basketball,50,Sports & Outdoors,292.66
+254_Painting,254,Painting,30,Home & Living,169.29
+815_Tablet,815,Tablet,10,Electronics,310.7
+791_Dress,791,Dress,20,Fashion,216.69
+909_Smartphone,909,Smartphone,10,Electronics,89.38
+939_Carpet,939,Carpet,30,Home & Living,325.88
+257_Carpet,257,Carpet,30,Home & Living,265.26
+576_Laptop,576,Laptop,10,Electronics,366.61
+411_Laptop,411,Laptop,10,Electronics,91.79
+787_Eraser,787,Eraser,40,Books & Stationery,36.37
+512_Headphones,512,Headphones,10,Electronics,312.87
+649_Blanket,649,Blanket,30,Home & Living,131.22
+322_Basketball,322,Basketball,50,Sports & Outdoors,24.0
+428_Pen,428,Pen,40,Books & Stationery,487.74
+209_Shirt,209,Shirt,20,Fashion,96.75
+300_Running_Shoes,300,Running Shoes,50,Sports & Outdoors,266.5
+482_Eraser,482,Eraser,40,Books & Stationery,121.29
+346_Blanket,346,Blanket,30,Home & Living,158.75
+347_Dress,347,Dress,20,Fashion,150.51
+897_Notebook,897,Notebook,40,Books & Stationery,14.47
+738_Smartwatch,738,Smartwatch,10,Electronics,193.09
+551_Pants,551,Pants,20,Fashion,360.32
+244_Pillow,244,Pillow,30,Home & Living,216.9
+577_Yoga_Mat,577,Yoga Mat,50,Sports & Outdoors,149.49
+829_T-shirt,829,T-shirt,20,Fashion,99.38
+480_Notebook,480,Notebook,40,Books & Stationery,353.23
+179_Smartwatch,179,Smartwatch,10,Electronics,20.84
+333_Novel,333,Novel,40,Books & Stationery,124.08
+586_Notebook,586,Notebook,40,Books & Stationery,395.01
+101_Headphones,101,Headphones,10,Electronics,49.31
+343_Smartwatch,343,Smartwatch,10,Electronics,240.37
+162_Novel,162,Novel,40,Books & Stationery,69.76
+759_Story_Book,759,Story Book,40,Books & Stationery,371.43
+299_Smartwatch,299,Smartwatch,10,Electronics,336.34
+451_Painting,451,Painting,30,Home & Living,87.72
+846_Soccer_Ball,846,Soccer Ball,50,Sports & Outdoors,134.12
+149_Laptop,149,Laptop,10,Electronics,486.9
+648_Dress,648,Dress,20,Fashion,296.5
+568_Smartwatch,568,Smartwatch,10,Electronics,393.9
+536_Laptop,536,Laptop,10,Electronics,87.27
+678_Smartphone,678,Smartphone,10,Electronics,184.2
+611_Skirt,611,Skirt,20,Fashion,124.01
+840_Story_Book,840,Story Book,40,Books & Stationery,20.46
+960_Tablet,960,Tablet,10,Electronics,356.25
+359_Tent,359,Tent,50,Sports & Outdoors,88.57
+970_Carpet,970,Carpet,30,Home & Living,189.89
+928_T-shirt,928,T-shirt,20,Fashion,313.67
+471_Smartwatch,471,Smartwatch,10,Electronics,411.33
+517_Basketball,517,Basketball,50,Sports & Outdoors,310.39
+970_Smartwatch,970,Smartwatch,10,Electronics,332.86
+761_Laptop,761,Laptop,10,Electronics,62.46
+735_Pen,735,Pen,40,Books & Stationery,267.65
+734_Shirt,734,Shirt,20,Fashion,361.74
+374_Novel,374,Novel,40,Books & Stationery,239.35
+639_Notebook,639,Notebook,40,Books & Stationery,399.18
+677_Smartphone,677,Smartphone,10,Electronics,418.88
+506_Smartphone,506,Smartphone,10,Electronics,365.33
+893_Shirt,893,Shirt,20,Fashion,316.41
+733_Smartwatch,733,Smartwatch,10,Electronics,185.4
+459_Laptop,459,Laptop,10,Electronics,398.31
+585_Shirt,585,Shirt,20,Fashion,499.23
+883_Yoga_Mat,883,Yoga Mat,50,Sports & Outdoors,423.98
+180_Carpet,180,Carpet,30,Home & Living,127.95
+285_Painting,285,Painting,30,Home & Living,481.21
+132_Headphones,132,Headphones,10,Electronics,301.92
+509_Headphones,509,Headphones,10,Electronics,492.35
+224_Carpet,224,Carpet,30,Home & Living,260.52
+146_Tablet,146,Tablet,10,Electronics,184.27
+646_Pants,646,Pants,20,Fashion,135.56
+747_T-shirt,747,T-shirt,20,Fashion,364.55
+453_Novel,453,Novel,40,Books & Stationery,392.26
+408_Novel,408,Novel,40,Books & Stationery,436.2
+417_Tablet,417,Tablet,10,Electronics,36.52
+292_Dress,292,Dress,20,Fashion,256.18
+580_Pen,580,Pen,40,Books & Stationery,378.89
+774_Vase,774,Vase,30,Home & Living,82.53
+955_Smartwatch,955,Smartwatch,10,Electronics,205.6
+312_Pants,312,Pants,20,Fashion,245.65
+881_Shirt,881,Shirt,20,Fashion,311.84
+747_Vase,747,Vase,30,Home & Living,168.47
+315_Notebook,315,Notebook,40,Books & Stationery,180.67
+471_Blanket,471,Blanket,30,Home & Living,493.95
+107_Basketball,107,Basketball,50,Sports & Outdoors,225.83
+854_Smartphone,854,Smartphone,10,Electronics,372.39
+158_Pillow,158,Pillow,30,Home & Living,178.2
+222_Blanket,222,Blanket,30,Home & Living,372.61
+418_Carpet,418,Carpet,30,Home & Living,246.68
+672_Tablet,672,Tablet,10,Electronics,295.67
+517_Headphones,517,Headphones,10,Electronics,108.34
+818_Smartphone,818,Smartphone,10,Electronics,200.44
+863_Pillow,863,Pillow,30,Home & Living,19.35
+300_Soccer_Ball,300,Soccer Ball,50,Sports & Outdoors,452.9
+128_Pants,128,Pants,20,Fashion,255.32
+749_Laptop,749,Laptop,10,Electronics,461.91
+149_T-shirt,149,T-shirt,20,Fashion,179.92
+703_Yoga_Mat,703,Yoga Mat,50,Sports & Outdoors,407.83
+642_T-shirt,642,T-shirt,20,Fashion,367.65
+290_Skirt,290,Skirt,20,Fashion,127.78
+856_Yoga_Mat,856,Yoga Mat,50,Sports & Outdoors,230.09
+173_Basketball,173,Basketball,50,Sports & Outdoors,432.67
+106_Skirt,106,Skirt,20,Fashion,497.89
+217_Dress,217,Dress,20,Fashion,43.23
+385_Blanket,385,Blanket,30,Home & Living,366.27
+329_Notebook,329,Notebook,40,Books & Stationery,227.07
+435_T-shirt,435,T-shirt,20,Fashion,74.46
+817_Carpet,817,Carpet,30,Home & Living,287.85
+433_Headphones,433,Headphones,10,Electronics,48.94
+663_Notebook,663,Notebook,40,Books & Stationery,100.15
+910_Pants,910,Pants,20,Fashion,25.79
+967_Pants,967,Pants,20,Fashion,381.31
+295_Eraser,295,Eraser,40,Books & Stationery,250.07
+569_Pen,569,Pen,40,Books & Stationery,390.35
+853_Vase,853,Vase,30,Home & Living,309.64
+143_Smartwatch,143,Smartwatch,10,Electronics,63.56
+842_Shirt,842,Shirt,20,Fashion,273.56
+209_Laptop,209,Laptop,10,Electronics,152.68
+368_Vase,368,Vase,30,Home & Living,91.58
+680_Basketball,680,Basketball,50,Sports & Outdoors,237.15
+937_Laptop,937,Laptop,10,Electronics,391.58
+788_Vase,788,Vase,30,Home & Living,22.21
+149_Skirt,149,Skirt,20,Fashion,54.19
+133_T-shirt,133,T-shirt,20,Fashion,54.68
+236_Running_Shoes,236,Running Shoes,50,Sports & Outdoors,366.17
+898_Running_Shoes,898,Running Shoes,50,Sports & Outdoors,31.51
+848_Pants,848,Pants,20,Fashion,435.72
+798_Painting,798,Painting,30,Home & Living,367.78
+319_Pants,319,Pants,20,Fashion,11.73
+430_Eraser,430,Eraser,40,Books & Stationery,405.65
+426_Running_Shoes,426,Running Shoes,50,Sports & Outdoors,232.33
+557_Shirt,557,Shirt,20,Fashion,146.28
+716_Laptop,716,Laptop,10,Electronics,82.65
+122_Smartwatch,122,Smartwatch,10,Electronics,420.63
+956_Tablet,956,Tablet,10,Electronics,496.93
+828_Tent,828,Tent,50,Sports & Outdoors,395.78
+306_Pillow,306,Pillow,30,Home & Living,55.63
+222_Tablet,222,Tablet,10,Electronics,423.22
+568_Painting,568,Painting,30,Home & Living,268.26
+582_Smartphone,582,Smartphone,10,Electronics,289.97
+881_Yoga_Mat,881,Yoga Mat,50,Sports & Outdoors,219.26
+729_Yoga_Mat,729,Yoga Mat,50,Sports & Outdoors,464.28
+146_Pen,146,Pen,40,Books & Stationery,405.91
+327_Shirt,327,Shirt,20,Fashion,499.5
+126_T-shirt,126,T-shirt,20,Fashion,323.9
+479_Painting,479,Painting,30,Home & Living,258.28
+953_Painting,953,Painting,30,Home & Living,204.06
+489_Pants,489,Pants,20,Fashion,171.95
+395_Novel,395,Novel,40,Books & Stationery,326.37
+822_Yoga_Mat,822,Yoga Mat,50,Sports & Outdoors,236.61
+663_Yoga_Mat,663,Yoga Mat,50,Sports & Outdoors,286.82
+510_Shirt,510,Shirt,20,Fashion,345.89
+142_Headphones,142,Headphones,10,Electronics,491.97
+237_Running_Shoes,237,Running Shoes,50,Sports & Outdoors,101.82
+640_Pillow,640,Pillow,30,Home & Living,143.03
+995_Notebook,995,Notebook,40,Books & Stationery,115.91
+184_Laptop,184,Laptop,10,Electronics,457.54
+750_Basketball,750,Basketball,50,Sports & Outdoors,103.2
+298_Blanket,298,Blanket,30,Home & Living,387.05
+186_Pants,186,Pants,20,Fashion,365.04
+797_Headphones,797,Headphones,10,Electronics,238.77
+882_Pillow,882,Pillow,30,Home & Living,293.0
+600_Pants,600,Pants,20,Fashion,150.42
+973_Headphones,973,Headphones,10,Electronics,83.17
+157_Tent,157,Tent,50,Sports & Outdoors,60.16
+499_Carpet,499,Carpet,30,Home & Living,227.39
+804_Smartphone,804,Smartphone,10,Electronics,197.96
+713_Tent,713,Tent,50,Sports & Outdoors,318.44
+256_Painting,256,Painting,30,Home & Living,410.55
+112_Tablet,112,Tablet,10,Electronics,288.22
+759_Novel,759,Novel,40,Books & Stationery,233.24
+801_Story_Book,801,Story Book,40,Books & Stationery,474.25
+550_Vase,550,Vase,30,Home & Living,99.84
+701_Vase,701,Vase,30,Home & Living,248.88
+866_Story_Book,866,Story Book,40,Books & Stationery,148.31
+974_Tablet,974,Tablet,10,Electronics,410.6
+635_Carpet,635,Carpet,30,Home & Living,235.88
+837_Basketball,837,Basketball,50,Sports & Outdoors,487.21
+524_Running_Shoes,524,Running Shoes,50,Sports & Outdoors,394.31
+712_Pants,712,Pants,20,Fashion,334.68
+175_Novel,175,Novel,40,Books & Stationery,300.16
+332_Story_Book,332,Story Book,40,Books & Stationery,160.94
+302_Running_Shoes,302,Running Shoes,50,Sports & Outdoors,170.43
+331_Shirt,331,Shirt,20,Fashion,452.6
+701_Skirt,701,Skirt,20,Fashion,270.32
+325_Dress,325,Dress,20,Fashion,156.87
+965_Notebook,965,Notebook,40,Books & Stationery,495.24
+510_Story_Book,510,Story Book,40,Books & Stationery,427.73
+445_Smartphone,445,Smartphone,10,Electronics,354.64
+410_Laptop,410,Laptop,10,Electronics,221.54
+177_Pen,177,Pen,40,Books & Stationery,196.97
